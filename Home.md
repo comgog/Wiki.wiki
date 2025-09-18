@@ -2,6 +2,8 @@
 
 - [백엔드](https://github.com/comgog/Wiki/wiki/Back%E2%80%90end)
 - [프론트엔드](https://github.com/comgog/Wiki/wiki/Front%E2%80%90end)
+- [인프라](https://github.com/comgog/Wiki/wiki/Infra)
 - [CS](https://github.com/comgog/Wiki/wiki/CS)
+
 
 
